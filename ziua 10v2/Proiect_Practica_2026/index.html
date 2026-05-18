@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+<meta http-equiv="Content-Security-Policy" content="default-src 
+'self'; script-src 'self' https://trusted.com; style-src 'self' 'unsafe-inline'; frame-src 
+'self' https://googleusercontent.com https://jumpshare.com;">
+
+    <title>AgencyRecruit — Theming Engine</title>
+    <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+
+<body>
+
+<!-- THEME TOGGLE -->
+<button id="themeToggle" class="theme-toggle">
+    🌙
+</button>
+
+
+
+<header>
+    <nav class="main-nav">
+
+        <!-- LOGO -->
+        <div class="logo-box">
+            <a href="#hero" class="logo">
+
+                <div class="logo-icon">
+                    <span class="person"></span>
+                </div>
+
+                <div class="logo-text">
+                    <span class="brand-name">RECRUTARE</span>
+                    <span class="tagline">Agenție de Plasare</span>
+                </div>
+
+            </a>
+        </div>
+
+        <!-- NAVIGATION -->
+        <ul>
+            <li><a href="#hero">Acasă</a></li>
+            <li><a href="#servicii">Servicii</a></li>
+            <li><a href="#formular">Formular</a></li>
+            <li><a href="#despre">Despre</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+
+    </nav>
+</header>
+
+<main>
+
+<!-- HERO -->
+<section id="hero">
+
+    <img src="assets/img/recruitare.png"
+         alt="Recruit Team"
+         class="hero-img">
+
+    <div class="hero-content">
+        <h1>Găsește jobul potrivit</h1>
+
+        <p>
+            Platformă modernă de recrutare cu sistem inteligent
+            de matching și experiență UI avansată.
+        </p>
+
+        <a href="assets/docs/test_formular.html" class="btn hero-btn">
+            Completează Formularul
+        </a>
+    </div>
+
+</section>
+
+<!-- 🧠 NEURAL CORE (între secțiuni) -->
+<div class="neural-glass" id="neuralGlass">
+    <div class="glass-core"></div>
+    <div class="glass-ring"></div>
+    <div class="glass-glow"></div>
+    <div class="glass-text">NEURAL CORE</div>
+</div>
+
+<!-- SECTION: SECURITY ACCESS -->
+<section class="security">
+    <div class="security__container">
+        <form class="security-form" id="accessForm">
+            <h2 class="security-form__title">Access Validation</h2>
+            
+            <div class="security-form__field">
+                <input 
+                    type="email" 
+                    id="email" 
+                    class="security-form__input" 
+                    placeholder=" " 
+                    required
+                />
+                <label for="email" class="security-form__label">Neural ID (Email)</label>
+                <div class="security-form__status-line"></div>
+            </div>
+
+            <div class="security-form__field">
+                <input 
+                    type="password" 
+                    id="pass" 
+                    class="security-form__input" 
+                    placeholder=" " 
+                    required 
+                    minlength="6"
+                />
+                <label for="pass" class="security-form__label">Access Key</label>
+                <div class="security-form__status-line"></div>
+            </div>
+
+            <button type="submit" class="security-form__button">
+                Initialize Link
+            </button>
+        </form>
+    </div>
+</section>
+
+<!-- SERVICII -->
+<section id="servicii">
+    <h2>Status Servicii GPU Orchestration</h2>
+
+    <div class="servicii-grid">
+
+        <!-- Card 1 (i=0) -->
+        <article class="card" style="--i: 0">
+            <div class="status-indicator online"></div>
+            <h3>Recrutare</h3>
+            <p>Selectăm candidații ideali pentru compania ta.</p>
+            <a href="#" class="btn">Detalii</a>
+        </article>
+
+        <!-- Card 2 (i=1) -->
+        <article class="card" style="--i: 1">
+            <div class="status-indicator online"></div>
+            <h3>Carieră</h3>
+            <p>Consultanță profesională și dezvoltare personală.</p>
+            <a href="#" class="btn">Start</a>
+        </article>
+
+        <!-- Card 3 (i=2) -->
+        <article class="card" style="--i: 2">
+            <div class="status-indicator online"></div>
+            <h3>AI Matching</h3>
+            <p>Potrivire automată job-candidat prin algoritmi AI.</p>
+            <a href="#" class="btn">Explorează</a>
+        </article>
+
+        <!-- Card 4 (i=3) -->
+        <article class="card" style="--i: 3">
+            <div class="status-indicator warning"></div>
+            <h3>Training</h3>
+            <p>Cursuri și workshop-uri pentru angajare rapidă.</p>
+            <a href="#" class="btn">Cursuri</a>
+        </article>
+
+        <!-- Card 5 (i=4) -->
+        <article class="card" style="--i: 4">
+            <div class="status-indicator online"></div>
+            <h3>HR Management</h3>
+            <p>Administrare și optimizare procese HR.</p>
+            <a href="#" class="btn">Info</a>
+        </article>
+
+        <!-- Card 6 (i=5) -->
+        <article class="card" style="--i: 5">
+            <div class="status-indicator online"></div>
+            <h3>CV Review</h3>
+            <p>Optimizare CV pentru interviuri și companii.</p>
+            <a href="#" class="btn">Verifică</a>
+        </article>
+
+    </div>
+</section>
+
+<!-- FORMULAR -->
+<section id="formular" class="formular-section">
+
+    <div class="formular-grid">
+
+        <!-- FORM -->
+        <div class="formular-card">
+
+            <h2>Trimite-ne un mesaj</h2>
+
+            <p>
+                Completează formularul pentru a fi contactat
+                de echipa noastră de recrutare.
+            </p>
+
+            <form id="contactForm">
+
+                <fieldset>
+
+                    <legend>Date personale</legend>
+
+                    <label for="fullname">Nume complet</label>
+
+                    <input
+                        type="text"
+                        id="fullname"
+                        placeholder="Ion Popescu"
+                        required
+                    />
+
+                    <label for="email">Email</label>
+
+                    <input
+                        type="email"
+                        id="email"
+                        placeholder="ion@email.md"
+                        required
+                    />
+
+                    <label for="phone">Telefon</label>
+
+                    <input
+                        type="tel"
+                        id="phone"
+                        placeholder="+373 600 000 00"
+                        required
+                    />
+
+                </fieldset>
+
+                <fieldset>
+
+                    <legend>Mesaj</legend>
+
+                    <label for="service">
+                        Serviciu
+                    </label>
+
+                    <select id="service" required>
+                        <option value="">
+                            Alege un serviciu
+                        </option>
+
+                        <option>Recrutare</option>
+                        <option>AI Matching</option>
+                        <option>Training</option>
+                        <option>HR</option>
+                    </select>
+
+                    <label for="message">
+                        Mesaj
+                    </label>
+
+                    <textarea
+                        id="message"
+                        rows="6"
+                        maxlength="250"
+                        placeholder="Scrie mesajul tău..."
+                        required>
+                    </textarea>
+
+                    <div class="char-counter">
+                        <span id="remainingChars">250</span>
+                        caractere rămase
+                    </div>
+
+                </fieldset>
+
+                <button class="btn submit-btn" type="submit">
+                    Trimite Mesaj
+                </button>
+
+            </form>
+
+        </div>
+
+        <!-- SIDEBAR -->
+        <aside class="formular-sidebar">
+
+            <h3>Date de Contact</h3>
+
+            <p>Chișinău, Moldova</p>
+            <p>+373 000 000 00</p>
+            <p>contact@recrutare.md</p>
+
+            <div class="map-wrapper">
+
+                <iframe
+                    src="https://www.google.com/maps?q=Chisinau,+Moldova&output=embed"
+                    loading="lazy">
+                </iframe>
+
+            </div>
+
+        </aside>
+
+    </div>
+
+</section>
+
+<!-- DESPRE -->
+<section id="despre" class="despre-section">
+    <h2>Despre Noi</h2>
+    <div class="despre-container">
+
+        <div class="video-presentation">
+            <h3>Video Prezentare</h3>
+            <div class="video-wrapper">
+               <iframe id="js_video_iframe" src="https://jumpshare.com/embed/6F7sGdLIjUPsRGeQFwNo" frameborder="0" webkitallowfullscreen mozallowfullscreen allowfullscreen style="position: absolute; top: 0; left: 0; width: 100%; height: 100%;"></iframe>
+            </div>
+        </div>
+
+        <div class="location-map">
+            <h3>Locația Noastră</h3>
+            <div class="map-container">
+                <iframe
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d87010.15852570077!2d28.81057475!3d47.01183145!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x40c97c3628b769a1%3A0x2374286f4484e2d2!2zQ2hpyJlpbsSDdSwgTW9sZG92YQ!5e0!3m2!1sro!2s!4v1715585000000!5m2!1sro!2s"
+                    loading="lazy">
+                </iframe>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+
+    <h2>Contact Rapid</h2>
+
+    <p>Chișinău, Moldova</p>
+    <p>contact@recrutare.md</p>
+    <p>+373 000 000 00</p>
+
+</section>
+
+</main>
+
+<footer>
+    <p>© 2026 AgencyRecruit</p>
+</footer>
+
+<script src="assets/js/script.js"></script>
+
+</body>
+</html>
